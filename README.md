@@ -37,14 +37,16 @@ status:      Ready   # open to contract and freelance work
 ### 🏗️ How I like to ship
 
 ```mermaid
-flowchart LR
-    A([Git push]) --> B[GitHub Actions<br/>OIDC, no stored keys]
-    B --> C[(Amazon ECR)]
-    C --> D[Argo CD<br/>GitOps]
-    D --> E[[Amazon EKS<br/>Karpenter]]
-    E --> F[OpenTelemetry + eBPF]
-    F --> G[(ClickHouse)]
-    G --> H([Dashboards, alerts,<br/>AI error triage])
+flowchart TB
+    subgraph SHIP[Ship]
+        direction LR
+        A([Git push]) --> B[GitHub Actions<br/>OIDC] --> C[Argo CD<br/>GitOps] --> D[[Amazon EKS<br/>Karpenter]]
+    end
+    subgraph SEE[Observe]
+        direction LR
+        E[OpenTelemetry<br/>+ eBPF] --> F[(ClickHouse)] --> G([Alerts and<br/>AI error triage])
+    end
+    SHIP --> SEE
 ```
 
 ### 🛠️ Toolbox
