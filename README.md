@@ -1,64 +1,91 @@
-### Hola 👋
+<div align="center">
 
-<!-- **dhairya137/dhairya137** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile. -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:326ce5&height=200&section=header&text=Dhairya%20Patel&fontSize=56&fontColor=ffffff&fontAlignY=40&desc=Senior%20DevOps%20Engineer&descSize=20&descAlignY=68" width="100%" alt="Dhairya Patel, Senior DevOps Engineer" />
 
-I am Dhairya, Fullstack developer from Gujarat, India
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=2800&pause=900&color=326CE5&center=true&vCenter=true&width=640&lines=I+build+and+run+production+Kubernetes+on+AWS;Terraform+%7C+GitOps+%7C+CI%2FCD+%7C+Observability;Cutting+cloud+waste+without+cutting+reliability;Open+to+remote+contract+work%2C+any+time+zone" alt="What I do" />
 
-- 🔭 I’m currently working on ... DevOps
-- 🌱 I’m currently learning ... Kubernetes
-- 🤔 I’m looking for help with ... Kubernetes
-- 💬 Ask me about ... DevOps
-- 📫 How to reach me: [twitter]
-- 😄 Visit <a href="https://dhairyapatel.in" target="_blank"> Here </a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-dhairyapatel.in-0f2027?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dhairyapatel.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/dhairya-patel-760388191/)
+![Available](https://img.shields.io/badge/Available-Remote%20contracts-2ea44f?style=for-the-badge)
 
-### Here you can find me
+</div>
 
-<p>
-<a href="https://github.com/dhairya137" target="_blank"><img alt="Github" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" /></a> 
-<a href="https://www.instagram.com/dhairya137/" target="_blank"><img alt="Instagram" src="https://img.shields.io/badge/instagram-%2312100E.svg?&style=for-the-badge&logo=instagram&logoColor=white&color=orange" /></a> 
-<a href="https://www.twitter.com/dp137" target="_blank"><img alt="Twitter" src="https://img.shields.io/badge/twitter-%2312100E.svg?&style=for-the-badge&logo=twitter&logoColor=white&color=blue" /></a>
- <a href="https://www.linkedin.com/in/patel-dhairya-760388191" target="_blank"><img alt="Twitter" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+---
 
-</p>
+### 👨‍💻 `kubectl describe engineer dhairya`
 
-### Languages and Tools:
+```yaml
+name:        Dhairya Patel
+role:        Senior DevOps Engineer (freelance)
+experience:  nearly 6 years
+location:    Gandhinagar, India   # remote, US hours welcome
+focus:       [AWS, Kubernetes, platform engineering, observability]
+status:      Ready   # open to contract and freelance work
+```
 
-<p>
-  <img alt="Docker" src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" />
-  <img alt="Go" src="https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white" />
-  <img alt="Python" src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
-  <img alt="Kubernetes" src="https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white" />
-  <img alt="Terraform" src="https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white" />
-  <img alt="Notion" src="https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white" />
-  <img alt="github actions" src="https://img.shields.io/badge/-Github_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
-  <img alt="Vagrant" src="https://img.shields.io/badge/vagrant-%231563FF.svg?style=for-the-badge&logo=vagrant&logoColor=white" />
-  <img alt="Jenkins" src="https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white" />
-  <img alt="Azure" src="https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-  <img alt="Heroku" src="https://img.shields.io/badge/-Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white" />
-  <img alt="Ansible" src="https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white" />
-  <img alt="Shell Script" src="https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-  <img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-  <img alt="git" src="https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+### 🚀 Impact in production
 
+<div align="center">
 
-## Hashnode Blog Post
-<!-- HASHNODE:START -->
-- [Comprehensive Guide to Ubuntu Server Hardening](https://blog.dhairyapatel.in/comprehensive-guide-to-ubuntu-server-hardening)
-- [Run a Minecraft Server with Docker Compose](https://blog.dhairyapatel.in/run-a-minecraft-server-with-docker-compose)
-- [Deploying a Django WebSocket Application with Uvicorn, Nginx, and PostgreSQL](https://blog.dhairyapatel.in/deploying-a-django-websocket-application-with-uvicorn-nginx-and-postgresql)
-- [Achieving Zero-Downtime Live Migration for Stateful Workloads with Drafter: An In-Depth Guide](https://blog.dhairyapatel.in/achieving-zero-downtime-live-migration-for-stateful-workloads-with-drafter-an-in-depth-guide)
-- [Implementing CI/CD with GitHub Actions: A Comprehensive Beginner&#39;s Guide: Part 2](https://blog.dhairyapatel.in/implementing-cicd-with-github-actions-a-comprehensive-beginners-guide-part-2)
-<!-- HASHNODE:END -->
+| ⚙️ Compute | ⚡ Speed | 🔒 Security | 📊 Observability |
+|:---:|:---:|:---:|:---:|
+| **26 → 5.4** | **345 → 203 ms** | **56 pods** | **~2M / day** |
+| reserved vCPU | p90 login latency | non-root, read-only | logs and spans |
 
-### GitHub Stats
+</div>
 
-<img align="left" alt="Dhairya's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=dhairya137&show_icons=true&theme=light&line_height=27" />
+### 🏗️ How I like to ship
 
-[website]: https://dhairya.xyz
-[twitter]: https://twitter.com/dp_137
-[instagram]: https://instagram.com/dhairya137
-[linkedin]: https://linkedin.com/in/dhairya](https://www.linkedin.com/in/dhairya-patel-760388191/
+```mermaid
+flowchart LR
+    A([Git push]) --> B[GitHub Actions<br/>OIDC, no stored keys]
+    B --> C[(Amazon ECR)]
+    C --> D[Argo CD<br/>GitOps]
+    D --> E[[Amazon EKS<br/>Karpenter]]
+    E --> F[OpenTelemetry + eBPF]
+    F --> G[(ClickHouse)]
+    G --> H([Dashboards, alerts,<br/>AI error triage])
+```
 
+### 🛠️ Toolbox
 
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=aws,azure,cloudflare,kubernetes,docker,terraform,ansible,githubactions,gitlab,jenkins&theme=dark" alt="AWS, Azure, Cloudflare, Kubernetes, Docker, Terraform, Ansible, GitHub Actions, GitLab, Jenkins" />
+<br/>
+<img src="https://skillicons.dev/icons?i=prometheus,grafana,go,ts,py,bash,linux,svelte,redis,mongodb&theme=dark" alt="Prometheus, Grafana, Go, TypeScript, Python, Bash, Linux, Svelte, Redis, MongoDB" />
+
+**Also:** Argo CD · Helm · Karpenter · KEDA · OpenTelemetry · ClickHouse · Oracle OKE · AWS CDK
+
+</div>
+
+### 🔭 Featured build: observability platform
+
+Logs, traces, a live service map, Kubernetes events, deployments and alerts in one place.
+
+- **Go, SvelteKit, ClickHouse, OpenTelemetry, eBPF** on Kubernetes
+- eBPF agents capture requests and database calls with **no code changes**
+- An LLM investigates errors using **read-only tools over redacted data**
+- **CLI and MCP server** so engineers and AI assistants can query it safely
+
+### 🎓 Certifications
+
+<div align="center">
+
+![AWS DevOps Pro](https://img.shields.io/badge/AWS-DevOps%20Engineer%20Professional-FF9900?style=for-the-badge)
+![GCP DevOps](https://img.shields.io/badge/Google%20Cloud-Professional%20DevOps%20Engineer-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![AWS Developer](https://img.shields.io/badge/AWS-Developer%20Associate-FF9900?style=for-the-badge)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💬 Need a hand with AWS, Kubernetes or CI/CD?
+
+**[Let's talk on LinkedIn →](https://www.linkedin.com/in/dhairya-patel-760388191/)**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:326ce5,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="" />
+
+</div>
