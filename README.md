@@ -34,20 +34,13 @@ status:      Ready   # open to contract and freelance work
 
 </div>
 
-### 🏗️ How I like to ship
+### 🏗️ How I ship, observe and secure
 
-```mermaid
-flowchart TB
-    subgraph SHIP[Ship]
-        direction LR
-        A([Git push]) --> B[GitHub Actions<br/>OIDC] --> C[Argo CD<br/>GitOps] --> D[[Amazon EKS<br/>Karpenter]]
-    end
-    subgraph SEE[Observe]
-        direction LR
-        E[OpenTelemetry<br/>+ eBPF] --> F[(ClickHouse)] --> G([Alerts and<br/>AI error triage])
-    end
-    SHIP --> SEE
-```
+<div align="center">
+
+<img src="assets/pipeline.svg" width="100%" alt="Delivery pipeline: git push, GitHub Actions, Amazon ECR, Argo CD, Amazon EKS, OpenTelemetry and eBPF, ClickHouse, alerts, with security built in" />
+
+</div>
 
 ### 🛠️ Toolbox
 
